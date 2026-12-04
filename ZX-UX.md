@@ -17,7 +17,7 @@ describe ZX-UX; this file says where the fork stands against it.
 
 | | |
 |---|---|
-| upstream `main` | ZX-UX. The fork follows it; its sources at **`f302288`** (2026-11-17) are the ones that make the shipped `zx-ux/tzx/ZX-UX.tzx` |
+| upstream `main` | ZX-UX. The fork follows it: at **`v1.0.0`** (`f80335c`, 2026-11-24, its history squashed into that one commit; the fork has its `README.md` and `LICENSE`). Its sources at **`f302288`** (2026-11-17), now only in the fork's history, are the ones that make the shipped `zx-ux/tzx/ZX-UX.tzx` |
 | `main` | the FDD3000 port, upstream merged (to `f302288`) |
 | `portable-hal` | the hardware layer (`platform/DESIGN.md`), the SDK's portable runtime, BASIC without the ROM, memory per platform, the TC3256 port, several terminals; ahead of `main` |
 
@@ -106,7 +106,7 @@ oracle (`test/fp`, `test/basic/romdiff.py`).
 ## Licence and credit
 
 ZX-UX is under the MIT licence (`LICENSE`: since 2026-11-21, upstream's
-7890e40; before, a non-commercial one), and so is the fork. Its files
+7890e40, now only in the fork's history; before, a non-commercial one), and so is the fork. Its files
 say *Based on original work by Supratim Sanyal of SANYALnet Labs
 (ZX-UX)* and *Adapted by Hugo Pinto of the LoadZX Museum*. Upstream's
 own files keep the non-commercial notice their headers were written

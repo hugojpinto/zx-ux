@@ -330,7 +330,7 @@ Each gallery uses an actual FUSE capture of a compiled ZX-UX program. The compac
 
 Our accompanying book, [*The Design of the ZX-UX Operating System*](docs/Design_of_the_ZX-UX_Operating_System.pdf), is meant to be opened wherever your interests lead. **Section 1, Installing and Using ZX-UX** shows how to boot the machine, use the shell and run the supplied programs. **Section 2, The Compilers** covers writing software in five languages. **Section 3, ZX-UX Architecture** traces the boot code, system calls, scheduler, memory and file system. Section 1 also has a short command reference for when the spelling escapes you.
 
-ZX-UX began in [Supratim Sanyal](https://supratim-sanyal.blogspot.com/)'s Spectrum notebooks. Sinclair BASIC gave way to Z80 machine code and, by the late 1980s, plans for a UNIX kernel. Work and family put the project on hold. Decades later, retirement made room to finish it. Guided by classic UNIX books and Erdogan Tan's Retro UNIX as a design reference, we built a fresh Z80 implementation. The kernel occupies 8K on a machine with 48K RAM. Every byte had to earn its place.
+ZX-UX began in notebooks. Sinclair BASIC gave way to Z80 machine code and, by the late 1980s, plans for a UNIX kernel. Work and family put the project on hold. Decades later, retirement made room to finish it. Guided by classic UNIX books and Erdogan Tan's Retro UNIX as a design reference, we built a fresh Z80 implementation. The kernel occupies 8K on a machine with 48K RAM. Every byte had to earn its place.
 
 Students of **operating-system and compiler design** can follow working code from boot to processes, files and five language toolchains. Readers drawn to computing history, UNIX legends and folklore will recognize familiar commands and classic game traditions. The code is small enough to study end to end, including the hard parts that diagrams have a habit of leaving out.
 
@@ -343,7 +343,5 @@ ZX-UX began in the 1980s as a personal Sinclair ZX Spectrum and Z80 programming 
 During the modern development phase, we used generative AI coding agents as assistants for integrating compiler toolchains, developing and refining supporting code, debugging, testing, technical documentation, and routine project tasks.
 
 The original vision predates modern AI by decades. The completed ZX-UX system runs as conventional Z80 software on the Sinclair ZX Spectrum 48K. Neither the operating system nor its SDK requires generative AI models or online AI services at runtime.
-
-See the [non-commercial project license](LICENSE) and [third-party notices](THIRD-PARTY) for use and attribution terms.
 
 **WRITE ON A DESKTOP. TEST UNDER UNIX. RUN ON A SPECTRUM.**
